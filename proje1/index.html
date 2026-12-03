@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#100b0e">
+
+    <title>Sana Söyleyemediklerim</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- GÜL YAPRAKLARI -->
+    <div id="petals" aria-hidden="true"></div>
+
+    <!-- MÜZİK -->
+    <audio id="music"
+           src="muzik.mp3"
+           loop
+           preload="none">
+    </audio>
+
+    <!-- GİRİŞ EKRANI -->
+    <section id="intro">
+
+        <span class="eyebrow">
+            SANA SÖYLEYEMEDİKLERİM
+        </span>
+
+        <div class="rose">🥀</div>
+
+        <h1>
+            Bazı hataların<br>
+            telafisi kolay değildir.
+        </h1>
+
+        <div class="line"></div>
+
+        <p>
+            Bu sayfayı yaptığım hatayı unutturmak
+            için değil, sana söyleyemediklerimi
+            anlatmak için hazırladım.
+        </p>
+
+        <button id="start">
+            Sana anlatmak istediklerim var
+            <span>↓</span>
+        </button>
+
+        <small class="music-note">
+            Müzik eşliğinde hazırlanmıştır.
+        </small>
+
+    </section>
+
+    <main id="main" hidden>
+
+        <div id="progress"></div>
+
+        <button id="sound"
+                aria-label="Müziği aç veya kapat">
+            ♫
+        </button>
+
+        <!-- BÖLÜM 1: FOTOĞRAFLAR -->
+
+        <section class="memory-section">
+
+            <div class="reveal heading">
+
+                <span class="eyebrow">
+                    BÖLÜM I
+                </span>
+
+                <h2>Bizden kalan anılar...</h2>
+
+                <div class="line"></div>
+
+                <p>
+                    Bu fotoğraflar geçmişteki
+                    güzel anlarımızdan geriye kalanlar.
+                    Yaptığım hatayı örtmek için değil,
+                    benim için ne ifade ettiklerini
+                    anlatmak için buradalar.
+                </p>
+
+                <span class="down">↓</span>
+
+            </div>
+
+            <!-- FOTOĞRAF 1 -->
+
+            <figure class="memory reveal">
+
+                <div class="photo-frame">
+
+                    <span class="placeholder">
+                        FOTOĞRAF 01
+                    </span>
+
+                    <img src="foto1.jpg"
+                         alt="Birlikte geçirdiğimiz bir an"
+                         loading="lazy">
+
+                </div>
+
+                <figcaption>
+                    Yanında olduğumda sıradan
+                    bir günün bile güzelleşmesi...
+                </figcaption>
+
+            </figure>
+
+            <!-- FOTOĞRAF 2 -->
+
+            <figure class="memory reveal">
+
+                <div class="photo-frame">
+
+                    <span class="placeholder">
+                        FOTOĞRAF 02
+                    </span>
+
+                    <img src="foto2.jpg"
+                         alt="Birlikte çekildiğimiz fotoğraf"
+                         loading="lazy">
+
+                </div>
+
+                <figcaption>
+                    Zamanın nasıl geçtiğini
+                    anlamadığımız o günler...
+                </figcaption>
+
+            </figure>
+
+            <!-- FOTOĞRAF 3 -->
+
+            <figure class="memory reveal">
+
+                <div class="photo-frame">
+
+                    <span class="placeholder">
+                        FOTOĞRAF 03
+                    </span>
+
+                    <img src="foto3.jpg"
+                         alt="Güzel bir hatıramız"
+                         loading="lazy">
+
+                </div>
+
+                <figcaption>
+                    Birlikte güldüğümüz,
+                    hiçbir şeyin eksik gelmediği anlar...
+                </figcaption>
+
+            </figure>
+
+            <!-- FOTOĞRAF 4 -->
+
+            <figure class="memory reveal">
+
+                <div class="photo-frame">
+
+                    <span class="placeholder">
+                        FOTOĞRAF 04
+                    </span>
+
+                    <img src="foto4.jpg"
+                         alt="Bir başka güzel anımız"
+                         loading="lazy">
+
+                </div>
+
+                <figcaption>
+                    Hayatımın bir parçası olduğun
+                    zamanlar için teşekkür ederim.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+        <!-- BÖLÜM 2: PİŞMANLIK -->
+
+        <section class="scene dark">
+
+            <div class="reveal">
+
+                <span class="eyebrow">
+                    BÖLÜM II
+                </span>
+
+                <h2>
+                    Keşke zamanı<br>
+                    geri alabilseydim.
+                </h2>
+
+                <div class="line"></div>
+
+                <p id="typing"></p>
+
+                <div class="small-rose">🥀</div>
+
+            </div>
+
+        </section>
+
+        <!-- BÖLÜM 3: ÖZÜR MEKTUBU -->
+
+        <section class="scene letter-section">
+
+            <div class="reveal">
+
+                <span class="eyebrow">
+                    BÖLÜM III
+                </span>
+
+                <h2>Kalbimden sana...</h2>
+
+                <div class="line"></div>
+
+                <p>
+                    Sana söylemek istediğim
+                    en önemli şeyleri bu
+                    mektuba bıraktım.
+                </p>
+
+                <button id="letterBtn"
+                        class="envelope"
+                        aria-label="Özür mektubunu aç"
+                        aria-expanded="false"
+                        aria-controls="letter">
+
+                    <span class="envelope-flap"></span>
+
+                    <span class="seal">♡</span>
+
+                </button>
+
+                <p id="letterHint" class="muted">
+                    Mektubu açmak için dokun.
+                </p>
+
+                <article id="letter" hidden>
+
+                    <span class="letter-title">
+                        Sana...
+                    </span>
+
+                    <p>
+                        Selin,
+
+                    Nereden başlayacağımı pek bilmiyorum ama içimden
+                    geçenleri sana anlatmak istiyorum
+                    </p>
+
+                    <p>
+                        Keşke bazı şeyleri en başından farklı yapabilseydim.
+                         Seni kırdığımın, güvenini sarstığımın farkındayım.
+                          Bazen insan düşünmeden yaptığı bir hatanın nelere mal olabileceğini sonradan anlıyor.
+                           Ben de bunun farkına çok geç vardım
+
+                    </p>
+
+                    <p>
+                       Senden yaşananları unutmanı ya da hiçbir şey olmamış gibi davranmanı beklemiyorum.
+                        Seni ne kadar kırdığımı biliyorum ve bunun pişmanlığını gerçekten yaşıyorum
+                    </p>
+
+                    <p>
+                        Seninle geçirdiğim zamanlar benim için gerçekten özeldi hiç kimseyle eğlenmediğim kadar
+                         eğlendim Birlikte güldüğümüz, konuştuğumuz, bazen hiçbir şey yapmadan sadece yan yana
+                          olduğumuz anları bile özlüyorum
+                    </p>
+
+                    <p>
+Eğer beni hâlâ seviyorsan, ki ben seni çok seviyorum
+, bence her şeyi tamamen bitirmek yerine birbirimize
+ bir kez daha şans vermeni istiyorum 
+                    </p>
+
+                    <p>
+                      Sana yeniden güzel şeyler hissettirebilmeyi, yüzünü güldürebilmeyi ve bu kez her
+                       şeyi daha doğru yaşayabilmeyi çok istiyorum Seninde ayrıldıktan sonra yaptığın bi 
+                       olay oldu ama benim yaptığım daha büyük ve bunun da benim yaptığım şeyden kaynaklı 
+                       olduğunu düşünüyorum  en azından böyle düşünmek istiyorum ama sana geçmişte yaşattığım
+                       her şeyi unutturacağıma söz veriyorum. Sana olan sevgimin gerçek olduğunu ve seni ne kadar
+                        çok sevdiğimi bilmeni istiyorum  ara sıra düşünüyorum bunu çabalıyorum anlamında söylemiyorum 
+                        zaten böyle olması gerekiyor ama ben hayatım boyunca ikinci bir kişi için böyle üzülüp
+                         çabalamadım ben bütün geleceğim seninle olsun istiyorum her zaman 2 aylık bi kız olmadığını 
+                         söyledim senle ilerisi olsun çok istiyorum eskisinden daha iyi olacağımızın sana garantisini 
+                         kesinlikle veriyorum seni çok seviyorum
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FİNAL -->
+
+        <section class="scene final-scene">
+
+            <div class="reveal">
+
+                <span class="eyebrow">
+                    SON SÖZ
+                </span>
+
+                <div class="rose">🥀</div>
+
+                <h2>
+                    Geçmişi değiştiremem.
+                </h2>
+
+                <p class="large-text">
+                    Ama bundan sonra nasıl
+                    biri olacağım benim elimde.
+                </p>
+
+                <div class="line"></div>
+
+                <p>
+                    Buraya kadar okuduğun için
+                    teşekkür ederim.
+                </p>
+
+                <p>
+                    Umarım hayat sana hak ettiğin
+                    huzuru ve mutluluğu getirir.
+                </p>
+
+                <h2 class="final-message">
+                    Özür dilerim.
+                </h2>
+
+                <span class="end-mark">♡</span>
+
+                <button id="back">
+                    Başa dön
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
